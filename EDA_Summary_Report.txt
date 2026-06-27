@@ -1,0 +1,42 @@
+
+BANK MARKETING CAMPAIGN - EDA SUMMARY REPORT
+=============================================
+
+DATASET OVERVIEW:
+- Total Customers Contacted: 41,188
+- Total Subscriptions: 4,640 (11.27%)
+- Total Non-Subscriptions: 36,548 (88.73%)
+
+KEY FINDINGS:
+1. CONTACT METHOD:
+   - Cellular contact yields 4x more subscriptions than telephone
+   - Recommendation: Increase budget for cellular campaigns
+
+2. BEST MONTHS TO CAMPAIGN:
+   - March, April and June have highest conversion rates
+   - May has most contacts but lowest conversion rate
+   - Recommendation: Focus campaigns in Mar, Apr, Jun
+
+3. TARGET JOB PROFILES:
+   - Admin workers have highest subscription count (1,352)
+   - Technicians and Students show good conversion rates
+   - Recommendation: Target admin and technician profiles
+
+4. TARGET AGE GROUP:
+   - Customers aged 25-40 subscribe the most
+   - Very low subscription rate after age 60
+   - Recommendation: Focus on 25-40 age group
+
+5. CALL DURATION:
+   - Longer call duration strongly correlates with subscription
+   - Recommendation: Train agents to extend call engagement
+
+RECOMMENDATIONS:
+1. Use CELLULAR contact method - 4x better ROI
+2. Launch campaigns in MARCH, APRIL and JUNE
+3. Target ADMIN workers aged 25-40
+4. Focus on improving CALL DURATION
+5. Reduce campaigns in MAY - high cost, low return
+
+Prepared by: AKSHAY
+Internship: SkillCraft Technology - Data Analytics
